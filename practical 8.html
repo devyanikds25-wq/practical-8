@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Image Gallery with Captions</title>
+    <style>
+        /* Gradient background for the whole page */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff7e5f, #feb47b);
+            color: white;
+            text-align: center;
+        }
+
+        /* Heading style */
+        h1 {
+            padding: 20px;
+            font-size: 2rem;
+        }
+
+        /* Gallery container */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        /* Each gallery item */
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 10px;
+            background: white;
+            color: black;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        /* Image styling */
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        /* Caption styling */
+        .caption {
+            padding: 10px;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.9);
+            text-align: center;
+        }
+
+        /* Hover effect: zoom + shadow */
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <h1>My Gradient Image Gallery</h1>
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1015/400/300" alt="Nature 1">
+            <div class="caption">Mountain View</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1016/400/300" alt="Nature 2">
+            <div class="caption">Forest Path</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1018/400/300" alt="Nature 3">
+            <div class="caption">River Flow</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1020/400/300" alt="Nature 4">
+            <div class="caption">Sunset Beach</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1024/400/300" alt="Nature 5">
+            <div class="caption">Majestic Eagle</div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1025/400/300" alt="Nature 6">
+            <div class="caption">Desert Dunes</div>
+        </div>
+    </div>
+</body>
+</html>
